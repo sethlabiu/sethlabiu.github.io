@@ -1,0 +1,21 @@
+---
+layout: lab
+title: "Publications"
+permalink: /publications/
+author_profile: false
+---
+
+{% assign publications = site.publications | sort: 'year' | reverse %}
+{% if publications.size > 0 %}
+  {% assign current_year = '' %}
+  {% for publication in publications %}
+    {% assign year = publication.year %}
+    {% if year != current_year %}
+      <h2 class="lab-year">{{ year }}</h2>
+      {% assign current_year = year %}
+    {% endif %}
+    {% include lab/publication-item.html publication=publication %}
+  {% endfor %}
+{% else %}
+  <p class="lab-empty">Our publication list is coming soon.</p>
+{% endif %}

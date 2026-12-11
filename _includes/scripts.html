@@ -1,0 +1,9 @@
+{% if page.lab_page %}
+<script defer src="{{ '/assets/js/lab.js' | relative_url }}"></script>
+{% else %}
+<script type="module" src="{{ base_path }}/assets/js/main.min.js"></script>
+{% endif %}
+
+{% include analytics.html %}
+
+{% include comments-providers/scripts.html %}

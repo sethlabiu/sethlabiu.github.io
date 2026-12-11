@@ -1,0 +1,10 @@
+# Main pages, in navigation order.
+main:
+  - title: "Home"
+    url: /
+  - title: "Publications"
+    url: /publications/
+  - title: "Projects"
+    url: /projects/
+  - title: "Team"
+    url: /team/

@@ -1,0 +1,21 @@
+{% assign publication = include.publication %}
+{% assign doi_url = publication.doi | default: '' %}
+{% if doi_url != '' %}
+  {% unless doi_url contains '://' %}{% assign doi_url = doi_url | prepend: 'https://doi.org/' %}{% endunless %}
+{% elsif publication.paperurl contains 'doi.org/' %}
+  {% assign doi_url = publication.paperurl %}
+{% endif %}
+<article class="lab-publication">
+  <h3>{% if doi_url != '' %}<a href="{{ doi_url | escape }}">{{ publication.title | escape }}</a>{% else %}{{ publication.title | escape }}{% endif %}</h3>
+  {% if publication.authors %}<p>{{ publication.authors | escape }}</p>{% endif %}
+  {% if publication.venue %}<p>{{ publication.venue | escape }}</p>{% endif %}
+  {% if publication.excerpt != '' and publication.excerpt %}<div>{{ publication.excerpt | markdownify }}</div>{% endif %}
+  {% if doi_url != '' or publication.paperurl or publication.codeurl or publication.projecturl %}
+    <ul class="lab-links" aria-label="Publication resources">
+      {% if doi_url != '' %}<li><a href="{{ doi_url | escape }}">DOI</a></li>{% endif %}
+      {% if publication.paperurl and publication.paperurl != doi_url %}<li><a href="{{ publication.paperurl | relative_url }}">Paper</a></li>{% endif %}
+      {% if publication.codeurl %}<li><a href="{{ publication.codeurl | relative_url }}">Code</a></li>{% endif %}
+      {% if publication.projecturl %}<li><a href="{{ publication.projecturl | relative_url }}">Project</a></li>{% endif %}
+    </ul>
+  {% endif %}
+</article>

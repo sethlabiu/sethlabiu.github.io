@@ -1,0 +1,28 @@
+---
+layout: lab
+title: "Projects"
+permalink: /projects/
+author_profile: false
+---
+
+{% assign projects = site.projects | where_exp: 'project', "project.status != 'On Hold'" | sort: 'title' %}
+{% if projects.size > 0 %}
+  <div class="lab-projects">
+    {% assign project_groups = 'Ongoing Projects|Completed Projects' | split: '|' %}
+    {% for group in project_groups %}
+      <section class="lab-project-group" aria-labelledby="project-group-{{ forloop.index }}">
+        <h2 id="project-group-{{ forloop.index }}">{{ group }}</h2>
+        <div class="lab-project-list">
+          {% for project in projects %}
+            {% if group == 'Completed Projects' %}
+              {% unless project.status == 'Complete' %}{% continue %}{% endunless %}
+            {% else %}
+              {% if project.status == 'Complete' %}{% continue %}{% endif %}
+            {% endif %}
+            {% include lab/project-item.html project=project %}
+          {% endfor %}
+        </div>
+      </section>
+    {% endfor %}
+  </div>
+{% else %}<p>Our research projects are coming soon.</p>{% endif %}

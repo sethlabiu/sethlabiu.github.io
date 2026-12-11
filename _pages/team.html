@@ -1,0 +1,65 @@
+---
+layout: lab
+title: "Team"
+permalink: /team/
+author_profile: false
+hide_title: true
+team_layout: true
+---
+
+<div class="lab-team-page">
+  <section aria-labelledby="work-with-us">
+    <h2 id="work-with-us">Work with us!</h2>
+    <p>Interested in our research on empathy, immersive technologies, and human-centered design? Please contact Dr. Ekaterina Muravevskaia at <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a> to discuss research and collaboration opportunities.</p>
+  </section>
+
+  {% assign member_groups = site.data.team | group_by: 'group' %}
+  {% for group in member_groups %}
+    {% unless group.name == 'Alumni' %}
+  <section aria-labelledby="member-group-{{ forloop.index }}">
+    <h2 id="member-group-{{ forloop.index }}">{{ group.name | escape }}</h2>
+    <div class="lab-team-grid">
+      {% for member in group.items %}
+          <article class="lab-team-person">
+            {% assign avatar = member.avatar | default: '/images/team/avatar-placeholder.svg' %}
+            {% if member.website %}<a class="lab-team-person__profile" href="{{ member.website | relative_url }}">{% endif %}
+              <img class="lab-team-person__avatar" src="{{ avatar | relative_url }}" alt="Portrait of {{ member.name | escape }}" width="80" height="80" loading="lazy">
+              <h3 class="lab-team-person__name">{{ member.name | escape }}</h3>
+            {% if member.website %}</a>{% endif %}
+            {% if member.email %}<a class="lab-team-person__email" href="mailto:{{ member.email | escape }}">{{ member.email | escape }}</a>{% endif %}
+            {% if member.role %}<p class="lab-team-person__role">{{ member.role | escape }}</p>{% endif %}
+          </article>
+      {% endfor %}
+    </div>
+  </section>
+    {% endunless %}
+  {% endfor %}
+
+  {% assign alumni = site.data.team | where: 'group', 'Alumni' %}
+  {% if alumni.size > 0 %}
+    <section aria-labelledby="alumni">
+      <h2 id="alumni">Alumni</h2>
+      <ul class="lab-team-alumni">
+        {% for member in alumni %}
+          <li>{% if member.website %}<a href="{{ member.website | relative_url }}">{{ member.name | escape }}</a>{% else %}{{ member.name | escape }}{% endif %}{% if member.alumni_note %}, {{ member.alumni_note | escape }}{% endif %}</li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endif %}
+
+  {% if site.data.team_photos.size > 0 %}
+    <section aria-labelledby="photo-archives">
+      <h2 id="photo-archives">Photo Archives</h2>
+      <div class="lab-team-photos">
+        {% for photo in site.data.team_photos %}
+          <figure>
+            {% if photo.url %}<a href="{{ photo.url | relative_url }}">{% endif %}
+              <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt | default: photo.title | escape }}" loading="lazy">
+            {% if photo.url %}</a>{% endif %}
+            <figcaption>{{ photo.title | escape }}{% if photo.caption %}<br>{{ photo.caption | escape }}{% endif %}</figcaption>
+          </figure>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
+</div>

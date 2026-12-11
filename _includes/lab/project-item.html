@@ -1,0 +1,11 @@
+{% assign project = include.project %}
+{% assign project_image = project.image | default: '/images/projects/project-placeholder.svg' %}
+<article class="lab-project">
+  <a class="lab-project__link" href="{{ project.url | relative_url }}">
+    <img class="lab-project__image" src="{{ project_image | relative_url }}" alt="{% if project.image %}{{ project.image_alt | default: project.title | escape }}{% else %}Image placeholder for {{ project.title | escape }}{% endif %}" width="640" height="360" loading="lazy">
+    <div class="lab-project__text">
+      <h3>{{ project.title | escape }}</h3>
+      {% if project.status == 'On Hold' %}<p class="lab-project__note">On hold</p>{% elsif project.status == nil or project.status == '' %}<p class="lab-project__note">Status to be confirmed</p>{% endif %}
+    </div>
+  </a>
+</article>

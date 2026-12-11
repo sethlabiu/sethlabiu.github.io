@@ -1,0 +1,31 @@
+---
+layout: compress
+---
+
+{% include base_path %}
+
+<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
+  <head>
+    {% include head.html %}
+    {% include head/custom.html %}
+  </head>
+
+  <body{% if page.lab_page %} class="lab-site{% if page.team_layout %} lab-site--team{% endif %}"{% endif %}>
+
+    {% include browser-upgrade.html %}
+    {% if page.lab_page %}{% include lab/masthead.html %}{% else %}{% include masthead.html %}{% endif %}
+
+    {{ content }}
+
+    <div class="page__footer">
+      <footer>
+        {% unless page.lab_page %}{% include footer/custom.html %}{% endunless %}
+        {% include footer.html %}
+      </footer>
+    </div>
+
+    {% include scripts.html %}
+
+  </body>
+</html>

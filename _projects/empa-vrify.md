@@ -1,0 +1,19 @@
+---
+title: "NSF RITEL: EMPA-VRify - Advancing Empathy Assessment for K-12 Learners through AI and Virtual Reality"
+excerpt: "This project proposes EMPA-VRify, an immersive VR-based assessment tool enhanced with AI that measures empathy through children’s in-game role-play behaviors. Building on prior VR empathy game research, EMPA-VRify combines immersive design with cognitive and affective empathy conceptualizations and AI-driven analysis of gameplay traces."
+status: "Active"
+---
+
+Social-Emotional Learning (SEL) is a national priority, and empathy is its cornerstone. Within the CASEL framework, empathy supports all five competencies—self-awareness, self-management, social awareness, relationship skills, and responsible decision-making. Yet current SEL assessments rely on self-reports and teacher ratings that are subjective, time-intensive, and difficult to scale. School counselors, often managing caseloads of 400+ students, lack efficient tools to monitor student needs. This project proposes EMPA-VRify, an immersive VR-based assessment tool enhanced with AI that measures empathy through children’s in-game role-play behaviors. Building on prior VR empathy game research, EMPA-VRify combines immersive design with cognitive and affective empathy conceptualizations and AI-driven analysis of gameplay traces. Empathy will serve as the pilot skill, but the framework is designed for extensibility across all CASEL competencies.
+
+## Team
+
+- Dr. Ekaterina Muravevskaia, Principal Investigator
+- Shreya Kamath, PhD Student
+- Ruby Thomas, Research Assistant
+- Shashank Katariya, Research Assistant
+- Siddharth Prabhakar, Research Assistant
+- Ying Zhong, PhD Student
+- External Collaborators
+- Dr. Hannah Bayne
+- Dr. Harley Locklear, Vignia Tech

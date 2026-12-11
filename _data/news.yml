@@ -1,0 +1,6 @@
+# News appears between Research and Selected Publications on the homepage.
+# Newest entries appear first (up to five). Keep [] until real news is supplied.
+# Example:
+# - date: 2026-12-02
+#   text: "A short lab announcement."
+[]
