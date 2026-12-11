@@ -10,6 +10,7 @@
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "SETH Lab"
+tagline                  : "Studying Empathy, Technology, and Humans"
 title_separator          : "-"
 name                     : &name "SETH Lab"
 description              : &description "SETH Lab at Indiana University Indianapolis studies empathy, technology, and humans."

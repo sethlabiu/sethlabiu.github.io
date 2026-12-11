@@ -13,17 +13,15 @@ team_layout: true
     <p>Interested in our research on empathy, immersive technologies, and human-centered design? Please contact Dr. Ekaterina Muravevskaia at <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a> to discuss research and collaboration opportunities.</p>
   </section>
 
-  {% assign member_groups = site.data.team | group_by: 'group' %}
-  {% for group in member_groups %}
-    {% unless group.name == 'Alumni' %}
-  <section aria-labelledby="member-group-{{ forloop.index }}">
-    <h2 id="member-group-{{ forloop.index }}">{{ group.name | escape }}</h2>
+  {% assign current_members = site.data.team | where_exp: 'member', "member.group != 'Alumni'" %}
+  <section aria-labelledby="current-members">
+    <h2 id="current-members">Current Members</h2>
     <div class="lab-team-grid">
-      {% for member in group.items %}
+      {% for member in current_members %}
           <article class="lab-team-person">
             {% assign avatar = member.avatar | default: '/images/team/avatar-placeholder.svg' %}
             {% if member.website %}<a class="lab-team-person__profile" href="{{ member.website | relative_url }}">{% endif %}
-              <img class="lab-team-person__avatar" src="{{ avatar | relative_url }}" alt="Portrait of {{ member.name | escape }}" width="80" height="80" loading="lazy">
+              <img class="lab-team-person__avatar" src="{{ avatar | relative_url }}" alt="Portrait of {{ member.name | escape }}" width="180" height="180" loading="lazy">
               <h3 class="lab-team-person__name">{{ member.name | escape }}</h3>
             {% if member.website %}</a>{% endif %}
             {% if member.email %}<a class="lab-team-person__email" href="mailto:{{ member.email | escape }}">{{ member.email | escape }}</a>{% endif %}
@@ -32,8 +30,6 @@ team_layout: true
       {% endfor %}
     </div>
   </section>
-    {% endunless %}
-  {% endfor %}
 
   {% assign alumni = site.data.team | where: 'group', 'Alumni' %}
   {% if alumni.size > 0 %}

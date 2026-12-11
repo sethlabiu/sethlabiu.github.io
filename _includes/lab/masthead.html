@@ -1,7 +1,13 @@
 <div class="masthead lab-masthead">
   <div class="masthead__inner-wrap">
     <nav class="lab-nav" aria-label="Main navigation">
-      <a class="lab-brand" href="{{ '/' | relative_url }}" aria-label="SETH Lab home"><img class="lab-brand__logo" src="{{ '/images/lab-logo.png' | relative_url }}" alt="" width="885" height="826"></a>
+      <a class="lab-brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }} home">
+        <img class="lab-brand__logo" src="{{ '/images/lab-logo.png' | relative_url }}" alt="" width="885" height="826">
+        <span class="lab-brand__text">
+          <span class="lab-brand__title">{{ site.title | escape }}</span>
+          {% if site.tagline %}<span class="lab-brand__tagline">{{ site.tagline | escape }}</span>{% endif %}
+        </span>
+      </a>
       <div class="lab-nav__right">
         <ul class="lab-nav__links">
           {% for link in site.data.navigation.main %}

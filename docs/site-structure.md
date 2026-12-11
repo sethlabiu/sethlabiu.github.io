@@ -11,15 +11,15 @@
 | Projects | `/projects/` | `_pages/projects.html` |
 | Team | `/team/` | `_pages/team.html` |
 
-导航左侧仅显示实验室 logo，Home 开始的链接整体右对齐；链接在 `_data/navigation.yml` 中配置，当前页会高亮，小屏使用原生可展开的 Menu。导航模板在 `_includes/lab/masthead.html` 中维护，页脚模板为 `_includes/footer.html`。实验室 logo 位于 `images/lab-logo.png`，导航中按 40 像素宽度等比显示，并用作浏览器标签页图标。
+页头左侧显示实验室 logo、SETH Lab 名称和副标题，右侧为导航；名称和副标题分别在 `_config.yml` 的 `title`、`tagline` 中维护。页头没有底部分隔线，当前页以加粗文字标识；小于 960 像素时使用原生可展开的 Menu。链接在 `_data/navigation.yml` 中配置，导航模板在 `_includes/lab/masthead.html` 中维护，页脚模板为 `_includes/footer.html`。实验室 logo 位于 `images/lab-logo.png`，页头中桌面按 64 像素、手机按 44 像素宽度等比显示，并用作浏览器标签页图标。
 
 四页共用 `_layouts/lab.html`，没有个人侧栏，也不会保留侧栏占用的空白。样式集中在 `_sass/layout/_lab.scss`，由 `assets/css/main.scss` 导入。页脚改为正常文档流，避免覆盖长页面。
 
-视觉沿用原模板的默认字体、颜色和标题样式，自定义布局不再覆盖字体和字号，直接继承模板的排版规则；无侧栏、圆形头像与响应式排列保留。浅色/深色切换由 `assets/js/lab.js` 提供，不依赖外部脚本；现有 Jekyll 部署流程保留。404 是系统页面，不计入四个主页面。
+正文沿用原模板的默认字体、颜色和标题样式；页头实验室名称单独使用 1.75rem 字号（手机 1.375rem），副标题使用 0.875rem。桌面导航文字的下端与副标题行的下端对齐。无侧栏、方形头像与响应式排列保留。浅色/深色切换由 `assets/js/lab.js` 提供，不依赖外部脚本；现有 Jekyll 部署流程保留。404 是系统页面，不计入四个主页面。
 
 ## 首页
 
-首页标题和副标题下方预留 4:1 横幅图片区域。当前显示普通占位框；有图片后，在 `_pages/about.md` 的 `banner_image` 中填写站内路径或完整 URL，并填写 `banner_alt`。设置图片后自动替换占位框，不影响模板字体和字号。
+首页在共用页头下方预留 4:1 横幅图片区域，不再重复显示实验室名称和副标题；仍保留辅助技术可读的一级标题。当前显示普通占位框；有图片后，在 `_pages/about.md` 的 `banner_image` 中填写站内路径或完整 URL，并填写 `banner_alt`。设置图片后自动替换占位框，不影响正文的模板字体和字号。
 
 首页采用普通标题和介绍段落，包含 Research、Selected Publications；合作高校直接放在研究介绍中。研究介绍直接修改 `_pages/about.md`。Research 与 Selected Publications 之间固定显示 News 区块，从 `_data/news.yml` 按日期倒序显示最新五条：
 
@@ -87,9 +87,11 @@ Project details in Markdown.
   bio: "Optional short biography."
 ```
 
-Team 页顶部为 Work with us! 联系说明，成员按 `group` 分为 Principal Investigator、PhD Students、Master’s Students 等独立区块。分组和组内成员按数据文件中的顺序显示，`group: Alumni` 的成员另以校友文字名单展示。
+Team 页顶部为 Work with us! 联系说明，所有现有成员统一放在 Current Members 网格中，按数据文件中的顺序显示，不再按 PI、PhD、Master 分组。身份直接使用 `role` 字段，在姓名和邮箱下方以灰色小字显示；`group: Alumni` 的成员另以校友文字名单展示。
 
-当前成员照片为 80 × 80 像素的小圆形头像，使用 `object-fit: cover` 居中裁切，桌面四列、手机和平板两列。照片下依次显示姓名、邮箱、职位，姓名和照片链接到个人主页。未填头像时使用通用 SVG 占位图。
+当前成员照片为 180 × 180 像素的正方形头像，使用 `object-fit: cover` 居中裁切，桌面四列、平板两列，窄于 440 像素的手机单列。照片下依次显示普通字重的姓名、邮箱、职位；姓名限制在与头像相同的 180 像素宽度内，超出自动换行。姓名和照片链接到个人主页。导师的身份显示为 Assistant Professor。未填头像时使用通用 SVG 占位图。
+
+成员照片放在 `images/team/`，在 `_data/team.yml` 的 `avatar` 字段填写对应路径，注意文件名大小写。已按文件名匹配 Ekaterina、Ying、Shreya、Ruby、Clara 和 Negin 的照片；其余成员保留占位图。
 
 成员简介仍完整保存在 `_data/team.yml`，Team 页按参考布局不展示长简介，也没有 Read bio 折叠项。校友仅以文字列表展示；没有毕业年份或去向时不补造。
 
