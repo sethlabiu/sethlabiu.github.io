@@ -21,6 +21,11 @@
 .lab-brand__text { display: flex; flex-direction: column; min-width: 0; gap: 0.3rem; }
 .lab-brand__title { font-size: 1.75rem; font-weight: bold; line-height: 1.1; white-space: nowrap; }
 .lab-brand__tagline { font-size: 0.875rem; font-weight: normal; line-height: 1.4; }
+.lab-brand__tagline-aside { white-space: nowrap; }
+.lab-brand__tagline-emphasis { color: #c7353e; font-style: italic; }
+.lab-brand__tagline-emphasis span { color: #357a38; }
+html[data-theme="dark"] .lab-brand__tagline-emphasis { color: #ff6067; }
+html[data-theme="dark"] .lab-brand__tagline-emphasis span { color: #78b45e; }
 .lab-nav__right { display: flex; flex-shrink: 0; align-items: center; gap: 1em; margin-left: auto; }
 .lab-nav__links { display: flex; align-items: center; gap: 1.5em; padding: 0; margin: 0; list-style: none; }
 .lab-nav__links a { display: block; padding: 0.4em 0; color: var(--global-masthead-link-color); text-decoration: none; }

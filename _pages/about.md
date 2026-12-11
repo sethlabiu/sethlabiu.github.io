@@ -3,7 +3,7 @@ layout: lab
 title: "Home"
 heading: "SETH Lab"
 hide_title: true
-description: "Studying Empathy, Technology, and Humans"
+description: "Studying Empathy, Technology, and (little) Humans"
 banner_placeholder: true
 banner_image: ""
 banner_alt: "SETH Lab banner"

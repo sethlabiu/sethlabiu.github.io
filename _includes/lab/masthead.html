@@ -5,7 +5,10 @@
         <img class="lab-brand__logo" src="{{ '/images/lab-logo.png' | relative_url }}" alt="" width="885" height="826">
         <span class="lab-brand__text">
           <span class="lab-brand__title">{{ site.title | escape }}</span>
-          {% if site.tagline %}<span class="lab-brand__tagline">{{ site.tagline | escape }}</span>{% endif %}
+          {% if site.tagline %}
+            {% capture tagline_emphasis %}<span class="lab-brand__tagline-aside">(<em class="lab-brand__tagline-emphasis">l<span>i</span>tt<span>l</span>e</em>)</span>{% endcapture %}
+            <span class="lab-brand__tagline">{{ site.tagline | escape | replace: '(little)', tagline_emphasis }}</span>
+          {% endif %}
         </span>
       </a>
       <div class="lab-nav__right">
