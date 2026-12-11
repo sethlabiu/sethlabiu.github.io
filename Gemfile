@@ -12,3 +12,7 @@ end
 
 gem 'kramdown', '>= 2.5'
 gem 'kramdown-parser-gfm'
+
+# Needed only to run the site locally on Windows. Linux and GitHub ignore these.
+gem 'tzinfo-data', platforms: [:windows, :jruby]
+gem 'wdm', '~> 0.2', platforms: [:windows]
