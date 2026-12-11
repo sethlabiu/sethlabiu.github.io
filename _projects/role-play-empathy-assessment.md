@@ -13,13 +13,13 @@ How can an interactive Empathy Evaluation Tool for middle school children be des
 
 ## Impact
 
-This project advances how empathy is understood and measured in children by introducing interactive, role-play based assessments. It contributes new tools for researchers and educators to evaluate empathy development n children.
+This project advances how empathy is understood and measured in children by introducing interactive, role-play based assessments. It contributes new tools for researchers and educators to evaluate empathy development in children.
 
 ## Team
 
-- Shreya Kamath, Reserach Assistant(Project Lead)
-- Ruby Thomas, Research Assistant
+- [Shreya Kamath](/team/#shreya-kamath), Research Assistant(Project Lead)
+- [Ruby Thomas](/team/#ruby-thomas), Research Assistant
 - Harley Locklear,
 - External Collaborator,
-- Dr. Hannah Bayne, Dr. Harley Locklear, Virgnia Tech
-- Ekaterina Muravevskaia, PI
+- Dr. Hannah Bayne, Dr. Harley Locklear, Virginia Tech
+- [Ekaterina Muravevskaia](/team/#ekaterina-muravevskaia), PI

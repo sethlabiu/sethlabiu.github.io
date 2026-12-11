@@ -8,7 +8,7 @@ This project has two aims: 1. How Social-Emotional Learning (SEL) is implemented
 
 ## Research Goals
 
-To explore the current state of SEL implementations:challenges and opportunites
+To explore the current state of SEL implementations:challenges and opportunities
 
 ## Impact
 
@@ -16,14 +16,14 @@ The findings from this project provide valuable insights into how educators perc
 
 ## Team
 
-- Shreya Kamath, Research Assistant
-- Karuna Saravanan, Research Assistant
-- Prantar Borah, Research Assistant
-- Roshan Naidu, Research Assistant
+- [Shreya Kamath](/team/#shreya-kamath), Research Assistant
+- [Karuna Saravanan](/team/#karuna-saravanan), Research Assistant
+- [Prantar Borah](/team/#prantar-borah), Research Assistant
+- [Roshan Naidu](/team/#roshan), Research Assistant
 - External Collaborators
-- Dr. Hannah Bayne, Dr. Harley Locklear, Virgnia Tech
-- Dr. Shashi Kant Shankar, Ahemdabad University
-- Dr. Ekaterina Muravevskaia, PI
+- Dr. Hannah Bayne, Dr. Harley Locklear, Virginia Tech
+- Dr. Shashi Kant Shankar, Ahmedabad University
+- [Dr. Ekaterina Muravevskaia](/team/#ekaterina-muravevskaia), PI
 
 ## Related Publications
 

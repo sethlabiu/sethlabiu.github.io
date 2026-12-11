@@ -24,18 +24,18 @@ This work advances interaction design knowledge through the following contributi
 
 ## Team
 
-- Shreya Kamath, Research Assistant (Project Lead)
-- Sri Sushmitha, Research Assistant
-- Shashidhara Narayanappa, Research Assitant
-- Himavanth Reddy, Reseaerch Assistant
-- Shashank Katariya, Research Assistant
-- Suhith Vasanth, Research Assistant
+- [Shreya Kamath](/team/#shreya-kamath), Research Assistant (Project Lead)
+- [Sri Sushmitha](/team/#sri-sushmita-vemuri), Research Assistant
+- [Shashidhara Narayanappa](/team/#shashidhara-narayanappa), Research Assistant
+- Himavanth Reddy, Research Assistant
+- [Shashank Katariya](/team/#shashank-katariya), Research Assistant
+- [Suhith Vasanth](/team/#suhith-vasanth), Research Assistant
 - Titi Afolabi, Research Assistant
 - External Collaborators:
-- Dr. Panos Markopaulos, Mentor, Eindhoven University of Technology
+- Dr. Panos Markopoulos, Mentor, Eindhoven University of Technology
 - Dr. Elizabeth Bonsignore, Mentor, University of Maryland
-- Dr. Francessco Cafaro, Mentor, Indiana University
-- Dr. Ekaterina Muravevskaia, PI
+- Dr. Francesco Cafaro, Mentor, Indiana University
+- [Dr. Ekaterina Muravevskaia](/team/#ekaterina-muravevskaia), PI
 
 ## Related Publications
 

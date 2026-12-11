@@ -18,7 +18,7 @@ team_layout: true
     <h2 id="current-members">Current Members</h2>
     <div class="lab-team-grid">
       {% for member in current_members %}
-          <article class="lab-team-person">
+          <article class="lab-team-person" id="{{ member.name | remove: 'Dr. ' | slugify }}">
             {% assign avatar = member.avatar | default: '/images/team/avatar-placeholder.svg' %}
             {% if member.website %}<a class="lab-team-person__profile" href="{{ member.website | relative_url }}">{% endif %}
               <img class="lab-team-person__avatar" src="{{ avatar | relative_url }}" alt="Portrait of {{ member.name | escape }}" width="170" height="170" loading="lazy">
@@ -37,7 +37,7 @@ team_layout: true
       <h2 id="alumni">Alumni</h2>
       <ul class="lab-team-alumni">
         {% for member in alumni %}
-          <li>{% if member.website %}<a href="{{ member.website | relative_url }}">{{ member.name | escape }}</a>{% else %}{{ member.name | escape }}{% endif %}{% if member.alumni_note %}, {{ member.alumni_note | escape }}{% endif %}</li>
+          <li id="{{ member.name | remove: 'Dr. ' | slugify }}">{% if member.website %}<a href="{{ member.website | relative_url }}">{{ member.name | escape }}</a>{% else %}{{ member.name | escape }}{% endif %}{% if member.alumni_note %}, {{ member.alumni_note | escape }}{% endif %}</li>
         {% endfor %}
       </ul>
     </section>

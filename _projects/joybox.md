@@ -8,9 +8,9 @@ The project investigates how AI scaffolding and adaptations can enable creative 
 
 ## Team
 
-- Ruby Thomas, Research Assitant(Project Lead)
-- Shreya Kamath, PhD Student
-- Joel Akinde, Research Assitant
-- Suhith Vasanth, Research Assitant
-- Ekaterina Muravevskaia, Co-PI
+- [Ruby Thomas](/team/#ruby-thomas), Research Assistant(Project Lead)
+- [Shreya Kamath](/team/#shreya-kamath), PhD Student
+- [Joel Akinde](/team/#joel-akinde), Research Assistant
+- [Suhith Vasanth](/team/#suhith-vasanth), Research Assistant
+- [Ekaterina Muravevskaia](/team/#ekaterina-muravevskaia), Co-PI
 - Kat Schrier, Marist University, PI

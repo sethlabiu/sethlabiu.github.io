@@ -4,11 +4,11 @@ excerpt: "This project systematically reviews literature on empathic design, exa
 status: "On Hold"
 ---
 
-Emapthic Design is an research method within Human Computer Interaction. It emphasizes understanding the user's first hand expereince and emotions. Unlike traditional design methods, empathic design uses observational interviews, role playing, story telling etc to understand the user's needs, pain points and gain deeper insights into how users feel and why they act.
+Empathic Design is a research method within Human Computer Interaction. It emphasizes understanding the user's first-hand experience and emotions. Unlike traditional design methods, empathic design uses observational interviews, role playing, story telling etc to understand the user's needs, pain points and gain deeper insights into how users feel and why they act.
 
-Currently, empathic design is inconsistently defined in academic literature. Across domains, empathic design is also refered through different terms such as; design empathy, empathy in design etc. Without consistency, the core principles of empathic design risk losing their meaning. 
+Currently, empathic design is inconsistently defined in academic literature. Across domains, empathic design is also referred through different terms such as; design empathy, empathy in design etc. Without consistency, the core principles of empathic design risk losing their meaning. 
 
-This projects aims to conduct a systematic literature review to clarify how empathic design is currently identified, used and distinguished from traditiona design methods across domains. By mapping key frameworks, highlighting challenges, this paper provides guidence for both researchers and design practitioners.
+This projects aims to conduct a systematic literature review to clarify how empathic design is currently identified, used and distinguished from traditional design methods across domains. By mapping key frameworks, highlighting challenges, this paper provides guidance for both researchers and design practitioners.
 
 ## Research Goals
 
@@ -20,4 +20,5 @@ This work provides researchers with clearer definitions and frameworks for study
 
 ## Team
 
-- Aditya Naik, Rhea Mittal
+- [Aditya Naik](/team/#aditya-naik)
+- [Rhea Mittal](/team/#rhea-mittal)

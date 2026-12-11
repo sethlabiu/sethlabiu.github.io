@@ -8,12 +8,12 @@ Social-Emotional Learning (SEL) is a national priority, and empathy is its corne
 
 ## Team
 
-- Dr. Ekaterina Muravevskaia, Principal Investigator
-- Shreya Kamath, PhD Student
-- Ruby Thomas, Research Assistant
-- Shashank Katariya, Research Assistant
-- Siddharth Prabhakar, Research Assistant
-- Ying Zhong, PhD Student
+- [Dr. Ekaterina Muravevskaia](/team/#ekaterina-muravevskaia), Principal Investigator
+- [Shreya Kamath](/team/#shreya-kamath), PhD Student
+- [Ruby Thomas](/team/#ruby-thomas), Research Assistant
+- [Shashank Katariya](/team/#shashank-katariya), Research Assistant
+- [Siddharth Prabhakar](/team/#siddharth-prabhakar), Research Assistant
+- [Ying Zhong](/team/#ying-zhong), PhD Student
 - External Collaborators
 - Dr. Hannah Bayne
-- Dr. Harley Locklear, Vignia Tech
+- Dr. Harley Locklear, Virginia Tech

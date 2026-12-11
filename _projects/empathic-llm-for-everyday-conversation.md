@@ -9,7 +9,7 @@ Through user interviews and scenario-based evaluation studies, this project inve
 
 ## Team
 
-- Ying Zhong, PhD Student
-- Clara Bihn, Research Assistant
-- Siddharth Prabhakar, Research Assistant
-- Dr. Ekaterina Muravevskaia, PI
+- [Ying Zhong](/team/#ying-zhong), PhD Student
+- [Clara Bihn](/team/#clara-bihn), Research Assistant
+- [Siddharth Prabhakar](/team/#siddharth-prabhakar), Research Assistant
+- [Dr. Ekaterina Muravevskaia](/team/#ekaterina-muravevskaia), PI

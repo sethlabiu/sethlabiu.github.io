@@ -9,6 +9,6 @@ Rehabilitation and successful reintegration of prisoners back to society depend 
 ## Team
 
 - Bicky Kuriyappan, PhD Student, Amrita University(Project Lead)
-- Clara Bihn, Research Assistant
-- Suhith Vasanth, Research Assistant
-- Ekaterina Muravevskaia, PI
+- [Clara Bihn](/team/#clara-bihn), Research Assistant
+- [Suhith Vasanth](/team/#suhith-vasanth), Research Assistant
+- [Ekaterina Muravevskaia](/team/#ekaterina-muravevskaia), PI

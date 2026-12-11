@@ -20,13 +20,13 @@ This study contributes to the understanding of how people emotionally engage wit
 
 ## Team
 
-- Shashidhara Narayanappa, Research Assistant (Project Lead)
-- Shreya Kamath
-- Prantar Borah, Research Assistant
+- [Shashidhara Narayanappa](/team/#shashidhara-narayanappa), Research Assistant (Project Lead)
+- [Shreya Kamath](/team/#shreya-kamath)
+- [Prantar Borah](/team/#prantar-borah), Research Assistant
 - Vigneshwar Ravi Rao
-- Ying Zhong
+- [Ying Zhong](/team/#ying-zhong)
 - Dr. Monu Verma, Postdoc, Advisor
-- Dr. Ekaterina Muravevskaia, PI
+- [Dr. Ekaterina Muravevskaia](/team/#ekaterina-muravevskaia), PI
 
 ## Related Publications
 
