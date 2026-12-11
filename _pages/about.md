@@ -4,9 +4,10 @@ title: "Home"
 heading: "SETH Lab"
 hide_title: true
 description: "Studying Empathy, Technology, and (little) Humans"
-banner_placeholder: true
-banner_image: ""
-banner_alt: "SETH Lab banner"
+banner_image: "/images/banner.png"
+banner_width: 1164
+banner_height: 388
+banner_alt: "Crayon illustration of two people wearing VR headsets and reaching toward each other."
 permalink: /
 author_profile: false
 redirect_from:

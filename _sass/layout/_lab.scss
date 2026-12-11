@@ -53,8 +53,8 @@ html[data-theme="dark"] .lab-theme-toggle .lab-theme-icon--moon { display: block
 .lab-page__header { margin-bottom: 2em; }
 .lab-page__header h1 { margin-bottom: 0.5em; }
 .lab-page__hero { margin-bottom: 2em; }
-.lab-page__banner { display: block; width: 100%; aspect-ratio: 4 / 1; min-height: 120px; object-fit: cover; }
-.lab-page__banner--placeholder { display: grid; place-items: center; border: 1px solid var(--global-border-color); background: var(--global-footer-bg-color); color: var(--global-text-color); }
+.lab-page__banner { display: block; width: 100%; max-width: 720px; height: auto; margin-inline: auto; }
+.lab-page__banner--placeholder { display: grid; place-items: center; aspect-ratio: 4 / 1; min-height: 120px; border: 1px solid var(--global-border-color); background: var(--global-footer-bg-color); color: var(--global-text-color); }
 .lab-page__content { overflow-wrap: break-word; }
 .lab-section { margin-bottom: 2em; }
 .lab-section h2 { margin-top: 0; }

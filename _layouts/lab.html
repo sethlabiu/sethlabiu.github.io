@@ -15,7 +15,7 @@ layout: default
     {% if has_banner %}
     <div class="lab-page__hero">
       {% if page.banner_image and page.banner_image != '' %}
-        <img class="lab-page__banner" src="{{ page.banner_image | relative_url }}" alt="{{ page.banner_alt | default: site.title | escape }}" width="1600" height="400">
+        <img class="lab-page__banner" src="{{ page.banner_image | relative_url }}" alt="{{ page.banner_alt | default: site.title | escape }}" width="{{ page.banner_width | default: 1600 }}" height="{{ page.banner_height | default: 400 }}">
       {% else %}
         <div class="lab-page__banner lab-page__banner--placeholder" role="img" aria-label="Lab banner image placeholder">Banner image</div>
       {% endif %}
