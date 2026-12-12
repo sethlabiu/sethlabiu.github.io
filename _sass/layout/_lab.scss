@@ -169,6 +169,10 @@ html[data-theme="dark"] .lab-theme-toggle .lab-theme-icon--moon { display: block
 .lab-team-page .lab-team-person__linkedin:hover { text-decoration: underline; }
 .lab-team-alumni__linkedin { margin-left: 0.25em; text-decoration: none; }
 
-/* Home: compact project links below selected publications. */
-.lab-featured-projects { margin: 0; padding: 0; list-style: none; }
-.lab-featured-projects li { margin-bottom: 0.75em; }
+/* Home: three featured project thumbnails below selected publications. */
+.lab-project-list--featured { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.lab-project-list--featured .lab-project .lab-project__link { grid-template-columns: 1fr; gap: 0.5em; }
+.lab-project-list--featured .lab-project__image { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; }
+@media (max-width: 899px) {
+  .lab-project-list--featured { grid-template-columns: 1fr; }
+}

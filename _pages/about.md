@@ -42,8 +42,8 @@ redirect_from:
 {% if featured.size > 0 %}
 <section class="lab-section" aria-labelledby="featured-heading">
   <div class="lab-section__heading"><h2 id="featured-heading">Featured Projects</h2><a href="{{ '/projects/' | relative_url }}">All projects</a></div>
-  <ul class="lab-featured-projects">
-    {% for project in featured limit:3 %}<li><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></li>{% endfor %}
-  </ul>
+  <div class="lab-project-list lab-project-list--featured">
+    {% for project in featured limit:3 %}{% include lab/project-item.html project=project %}{% endfor %}
+  </div>
 </section>
 {% endif %}
