@@ -10,7 +10,7 @@ team_layout: true
 <div class="lab-team-page">
   <section aria-labelledby="work-with-us">
     <h2 id="work-with-us">Work with us!</h2>
-    <p>Interested in our research on empathy, immersive technologies, and human-centered design? Please contact Dr. Ekaterina Muravevskaia at <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a> to discuss research and collaboration opportunities.</p>
+    <p>Interested in our research on empathy, immersive technologies, and human-centered design? We offer positions for independent study, and research assistants. Please contact Dr. Ekaterina Muravevskaia at <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a> to discuss research and collaboration opportunities.</p>
   </section>
 
   {% assign current_members = site.data.team | where_exp: 'member', "member.group != 'Alumni'" %}
@@ -21,7 +21,7 @@ team_layout: true
           <article class="lab-team-person">
             {% assign avatar = member.avatar | default: '/images/team/avatar-placeholder.svg' %}
             {% if member.website %}<a class="lab-team-person__profile" href="{{ member.website | relative_url }}">{% endif %}
-              <img class="lab-team-person__avatar" src="{{ avatar | relative_url }}" alt="Portrait of {{ member.name | escape }}" width="180" height="180" loading="lazy">
+              <img class="lab-team-person__avatar" src="{{ avatar | relative_url }}" alt="Portrait of {{ member.name | escape }}" width="170" height="170" loading="lazy">
               <h3 class="lab-team-person__name">{{ member.name | escape }}</h3>
             {% if member.website %}</a>{% endif %}
             {% if member.email %}<a class="lab-team-person__email" href="mailto:{{ member.email | escape }}">{{ member.email | escape }}</a>{% endif %}
