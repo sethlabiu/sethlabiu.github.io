@@ -186,3 +186,7 @@ html[data-theme="dark"] .lab-theme-toggle .lab-theme-icon--moon { display: block
 .lab-director__photo { flex-shrink: 0; width: 160px; height: 160px; object-fit: cover; }
 .lab-director__name { margin-top: 0; }
 @media (max-width: 600px) { .lab-director { flex-direction: column; } .lab-stat__number { font-size: 1.5rem; } }
+/* Featured cards on the homepage: image above the title so long titles have room */
+.lab-project-list--featured .lab-project .lab-project__link { grid-template-columns: 1fr; gap: 0.5em; }
+.lab-project-list--featured .lab-project__image { width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.lab-project-list--featured .lab-project__text h3 { margin-top: 0; font-size: 1rem; }
