@@ -1,5 +1,7 @@
 ---
 title: "Empathic LLM for Everyday Personal Conversation"
+image: "/images/projects/empathic-llm-for-everyday-conversation.jpg"
+image_alt: "Title card for Empathic LLM for Everyday Personal Conversation"
 excerpt: "This project explores how large language models (LLMs) can respond empathetically to users in everyday personal conversations. We investigate how different response components and users' emotional and practical needs shape perceived empathy, aiming to inform the design of more supportive and context-sensitive conversational AI."
 status: "Active"
 ---

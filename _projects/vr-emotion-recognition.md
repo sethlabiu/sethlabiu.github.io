@@ -1,5 +1,7 @@
 ---
 title: "VR Emotion Recognition"
+image: "/images/projects/vr-emotion-recognition.jpg"
+image_alt: "Title card for VR Emotion Recognition"
 excerpt: "We explore whether VR headsets like the Meta Quest Pro can accurately recognize emotions using facial and eye tracking data. Participants view emotional videos in VR while their expressions are recorded and compared to their self-reported feelings. This helps assess the potential of VR for real-time emotion recognition in immersive experiences."
 status: "Complete"
 ---

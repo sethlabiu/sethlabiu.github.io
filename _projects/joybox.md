@@ -1,5 +1,7 @@
 ---
 title: "NSF Foundry: Ethical AI Game Creation Toolbox for ADHD Youth"
+image: "/images/projects/joybox.jpg"
+image_alt: "Title card for NSF Foundry: Ethical AI Game Creation Toolbox for ADHD Youth"
 excerpt: "This project works on understanding the perspectives of parents and educators of ADHD youth to develop design guidelines for an ethical AI-assisted game-creation toolbox application for youth ages 9-16 called “JoyBox.” The tool aims to support youth with ADHD and executive function needs by scaffolding learners so they can translate STEM concepts into playable games, animations, and illustrated stories. The toolbox also aims to enhance creative self-efficacy, design thinking skills, perspective-taking, and responsible AI use."
 status: "Active"
 ---

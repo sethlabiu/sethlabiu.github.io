@@ -1,5 +1,7 @@
 ---
 title: "NSF RITEL: EMPA-VRify - Advancing Empathy Assessment for K-12 Learners through AI and Virtual Reality"
+image: "/images/projects/empa-vrify.jpg"
+image_alt: "Title card for NSF RITEL: EMPA-VRify - Advancing Empathy Assessment for K-12 Learners through AI and Virtual Reality"
 excerpt: "This project proposes EMPA-VRify, an immersive VR-based assessment tool enhanced with AI that measures empathy through children’s in-game role-play behaviors. Building on prior VR empathy game research, EMPA-VRify combines immersive design with cognitive and affective empathy conceptualizations and AI-driven analysis of gameplay traces."
 status: "Active"
 featured: true

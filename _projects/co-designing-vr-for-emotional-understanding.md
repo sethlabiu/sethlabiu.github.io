@@ -1,5 +1,7 @@
 ---
 title: "Co-Designing VR to support children in understanding emotions and empathy development"
+image: "/images/projects/co-designing-vr-for-emotional-understanding.jpg"
+image_alt: "Title card for Co-Designing VR to support children in understanding emotions and empathy development"
 excerpt: "This project explores how children design virtual reality (VR) experiences that support children’s emotional understanding. Through co-design sessions, 20 children aged 7–14 designed VR games to help an alien understand human emotions. We examined their game ideas and how peer interactions and adult guidance shaped their contributions. The findings inform both design guidelines for VR experiences that help children recognize and interpret emotions and offers recommendations for facilitating emotion-centered co-design sessions with children."
 status: "Active"
 featured: true

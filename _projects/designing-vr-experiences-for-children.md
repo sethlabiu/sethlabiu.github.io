@@ -1,5 +1,7 @@
 ---
 title: "Designing VR experiences for children"
+image: "/images/projects/designing-vr-experiences-for-children.jpg"
+image_alt: "Title card for Designing VR experiences for children"
 excerpt: "The systematic literature review examines design methodologies and practices in developing Virtual Reality (VR) applications for children. Following PRISMA guidelines, publications across ACM Digital Library and IEEE Xplore were analyzed to synthesize existing approaches and guide the future design of VR applications for children."
 status: "On Hold"
 ---

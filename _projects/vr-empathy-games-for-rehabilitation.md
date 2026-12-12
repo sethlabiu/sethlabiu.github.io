@@ -1,5 +1,7 @@
 ---
 title: "VR Empathy Games for Rehabilitation"
+image: "/images/projects/vr-empathy-games-for-rehabilitation.jpg"
+image_alt: "Title card for VR Empathy Games for Rehabilitation"
 excerpt: "This project investigates the ways to use VR games for incarcerated people in order to help them to reintegrate back to society."
 status: "Active"
 ---

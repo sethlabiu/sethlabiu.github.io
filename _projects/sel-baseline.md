@@ -1,5 +1,7 @@
 ---
 title: "SEL baseline"
+image: "/images/projects/sel-baseline.jpg"
+image_alt: "Title card for SEL baseline"
 excerpt: "This project has two aims: 1. How Social-Emotional Learning (SEL) is implemented in middle-school settings and examines its effectiveness, challenges, and opportunities for improvement through interviews with school counselors and teachers in Indiana, United States 2. Explores the perception of school counselors and educators in Indiana on the integration of virtual reality and artificial intelligence for SEL implementation( This work has been accepted at ICALT(International Conference on Advanced Learning Technologies), 2026"
 status: "Complete"
 ---

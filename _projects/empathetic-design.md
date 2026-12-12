@@ -1,5 +1,7 @@
 ---
 title: "Empathetic Design"
+image: "/images/projects/empathetic-design.jpg"
+image_alt: "Title card for Empathetic Design"
 excerpt: "This project systematically reviews literature on empathic design, examining its definitions, methods, and frameworks. It highlights differences from traditional design approaches, and terminology. The study provides insights to guide future research and practice in creating emotionally resonant, user-centered design solutions."
 status: "On Hold"
 ---
