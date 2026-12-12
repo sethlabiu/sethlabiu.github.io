@@ -29,7 +29,7 @@ This work advances interaction design knowledge through the following contributi
 - [Shreya Kamath](/team/#shreya-kamath), Research Assistant (Project Lead)
 - [Sri Sushmitha](/team/#sri-sushmita-vemuri), Research Assistant
 - [Shashidhara Narayanappa](/team/#shashidhara-narayanappa), Research Assistant
-- Himavanth Reddy, Research Assistant
+- [Himavanth Reddy](/team/#himavanth-reddy-vemula), Research Assistant
 - [Shashank Katariya](/team/#shashank-katariya), Research Assistant
 - [Suhith Vasanth](/team/#suhith-vasanth), Research Assistant
 - Titi Afolabi, Research Assistant

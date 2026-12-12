@@ -22,5 +22,5 @@ This review provides a structured synthesis of how VR applications are designed 
 - [Shreya Kamath](/team/#shreya-kamath), Research Assistant
 - [Sahil Deshpande](/team/#sahil-deshpande), Research Assistant
 - [Ying Zhong](/team/#ying-zhong), PhD Student
-- Adina Friedman, PhD Student
+- [Adina Friedman](/team/#adina-friedman), PhD Student
 - [Dr. Ekaterina Muravevskaia](/team/#ekaterina-muravevskaia), PI
