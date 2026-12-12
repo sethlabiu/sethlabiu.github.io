@@ -8,3 +8,5 @@ main:
     url: /projects/
   - title: "Team"
     url: /team/
+  - title: "Social"
+    url: /social/

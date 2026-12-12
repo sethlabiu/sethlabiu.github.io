@@ -1,0 +1,100 @@
+- id: 2026-hiking
+  category: social
+  title: "Hiking"
+  date_label: "November 2026"
+  photos:
+    - image: /images/social/2026-hiking/01.webp
+      thumbnail: /images/social/2026-hiking/01-thumb.webp
+      width: 1600
+      height: 900
+      alt: "Hiking, November 2026, photo 1"
+- id: 2026-graduation
+  category: social
+  title: "Graduation"
+  date_label: "May 2026"
+  photos:
+    - image: /images/social/2026-graduation/01.webp
+      thumbnail: /images/social/2026-graduation/01-thumb.webp
+      width: 1200
+      height: 1600
+      alt: "Graduation, May 2026, photo 1"
+- id: 2026-january-potluck
+  category: social
+  title: "Potluck"
+  date_label: "January 2026"
+  photos:
+    - image: /images/social/2026-january-potluck/01.webp
+      thumbnail: /images/social/2026-january-potluck/01-thumb.webp
+      width: 1600
+      height: 1200
+      alt: "Potluck, January 2026, photo 1"
+- id: 2026-regatta
+  category: social
+  title: "Regatta"
+  date_label: "2026"
+  photos:
+    - image: /images/social/2026-regatta/01.webp
+      thumbnail: /images/social/2026-regatta/01-thumb.webp
+      width: 1600
+      height: 1200
+      alt: "Regatta, 2026, photo 1"
+- id: 2026-scouting-america
+  category: event
+  title: "Scouting America Event"
+  date_label: "2026"
+  photos:
+    - image: /images/social/2026-scouting-america/01.webp
+      thumbnail: /images/social/2026-scouting-america/01-thumb.webp
+      width: 1600
+      height: 1200
+      alt: "Scouting America Event, 2026, photo 1"
+    - image: /images/social/2026-scouting-america/02.webp
+      thumbnail: /images/social/2026-scouting-america/02-thumb.webp
+      width: 1600
+      height: 1200
+      alt: "Scouting America Event, 2026, photo 2"
+- id: 2025-november-potluck
+  category: social
+  title: "Potluck"
+  date_label: "November 2025"
+  photos:
+    - image: /images/social/2025-november-potluck/01.webp
+      thumbnail: /images/social/2025-november-potluck/01-thumb.webp
+      width: 1600
+      height: 1200
+      alt: "Potluck, November 2025, photo 1"
+- id: 2025-luddy-symposium
+  category: event
+  title: "Luddy Symposium"
+  date_label: "2025"
+  photos:
+    - image: /images/social/2025-luddy-symposium/01.webp
+      thumbnail: /images/social/2025-luddy-symposium/01-thumb.webp
+      width: 1200
+      height: 1600
+      alt: "Luddy Symposium, 2025, photo 1"
+    - image: /images/social/2025-luddy-symposium/02.webp
+      thumbnail: /images/social/2025-luddy-symposium/02-thumb.webp
+      width: 1200
+      height: 1600
+      alt: "Luddy Symposium, 2025, photo 2"
+    - image: /images/social/2025-luddy-symposium/03.webp
+      thumbnail: /images/social/2025-luddy-symposium/03-thumb.webp
+      width: 1200
+      height: 1600
+      alt: "Luddy Symposium, 2025, photo 3"
+    - image: /images/social/2025-luddy-symposium/04.webp
+      thumbnail: /images/social/2025-luddy-symposium/04-thumb.webp
+      width: 1600
+      height: 1200
+      alt: "Luddy Symposium, 2025, photo 4"
+- id: 2025-snowman
+  category: social
+  title: "Snowman"
+  date_label: "January 2025"
+  photos:
+    - image: /images/social/2025-snowman/01.webp
+      thumbnail: /images/social/2025-snowman/01-thumb.webp
+      width: 1600
+      height: 1200
+      alt: "Snowman, January 2025, photo 1"

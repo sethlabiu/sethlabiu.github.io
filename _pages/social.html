@@ -1,0 +1,47 @@
+---
+layout: lab
+title: "Social"
+description: "Moments from lab events and activities."
+permalink: /social/
+author_profile: false
+---
+
+{% if site.data.social.size > 0 %}
+  {% assign social_events = site.data.social | where: 'category', 'social' %}
+  {% if social_events.size > 0 %}
+    <section class="lab-social-event lab-social-collection" aria-labelledby="social-activities-heading">
+      <h2 id="social-activities-heading">Social Activities</h2>
+      <div class="lab-social-gallery">
+        {% for event in social_events %}
+          {% for photo in event.photos %}
+            {% include lab/social-photo.html photo=photo event=event show_event=true %}
+          {% endfor %}
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
+
+  {% assign other_events = site.data.social | where_exp: 'event', "event.category != 'social'" %}
+  <div class="lab-social-other-events">
+  {% for event in other_events %}
+    <section class="lab-social-event" id="{{ event.id | escape }}" aria-labelledby="{{ event.id | escape }}-heading">
+      <h2 id="{{ event.id | escape }}-heading">{{ event.title | escape }}</h2>
+      {% if event.date_label %}<p class="lab-social-event__date">{{ event.date_label | escape }}</p>{% endif %}
+      <div class="lab-social-gallery">
+        {% for photo in event.photos %}
+          {% include lab/social-photo.html photo=photo event=event %}
+        {% endfor %}
+      </div>
+    </section>
+  {% endfor %}
+  </div>
+  <dialog class="lab-photo-viewer" id="lab-photo-viewer" aria-labelledby="lab-photo-viewer-title">
+    <div class="lab-photo-viewer__toolbar">
+      <p id="lab-photo-viewer-title"></p>
+      <button class="lab-photo-viewer__close" type="button" aria-label="Close photo" autofocus>Close</button>
+    </div>
+    <img class="lab-photo-viewer__image" alt="">
+  </dialog>
+{% else %}
+  <p>Lab photos will be added soon.</p>
+{% endif %}

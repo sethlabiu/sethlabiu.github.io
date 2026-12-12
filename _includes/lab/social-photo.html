@@ -1,0 +1,12 @@
+{% assign photo = include.photo %}
+{% assign event = include.event %}
+<figure>
+  <a href="{{ photo.image | relative_url }}" data-photo-title="{{ event.title | escape }}{% if event.date_label %} · {{ event.date_label | escape }}{% endif %}" aria-label="View full photo: {{ photo.alt | default: event.title | escape }}">
+    <img src="{{ photo.thumbnail | default: photo.image | relative_url }}" alt="{{ photo.alt | default: event.title | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async">
+  </a>
+  {% if include.show_event %}
+    <figcaption>{{ event.title | escape }}{% if event.date_label %} · {{ event.date_label | escape }}{% endif %}{% if photo.caption %}<br>{{ photo.caption | escape }}{% endif %}</figcaption>
+  {% elsif photo.caption %}
+    <figcaption>{{ photo.caption | escape }}</figcaption>
+  {% endif %}
+</figure>
