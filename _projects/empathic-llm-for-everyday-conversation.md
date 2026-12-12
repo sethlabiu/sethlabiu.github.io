@@ -1,6 +1,7 @@
 ---
 title: "Empathic LLM for Everyday Personal Conversation"
 excerpt: "This project explores how large language models (LLMs) can respond empathetically to users in everyday personal conversations. We investigate how different response components and users' emotional and practical needs shape perceived empathy, aiming to inform the design of more supportive and context-sensitive conversational AI."
+status: "Active"
 ---
 
 As large language models (LLMs) become increasingly integrated into everyday life, people are turning to conversational AI not only for information but also to share personal experiences, express emotions, and seek support. However, what makes an AI response feel empathic, and how this perception varies depending on what users need, remains insufficiently understood.

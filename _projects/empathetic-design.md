@@ -8,7 +8,7 @@ Empathic Design is a research method within Human Computer Interaction. It empha
 
 Currently, empathic design is inconsistently defined in academic literature. Across domains, empathic design is also referred through different terms such as; design empathy, empathy in design etc. Without consistency, the core principles of empathic design risk losing their meaning. 
 
-This projects aims to conduct a systematic literature review to clarify how empathic design is currently identified, used and distinguished from traditional design methods across domains. By mapping key frameworks, highlighting challenges, this paper provides guidance for both researchers and design practitioners.
+This project aims to conduct a systematic literature review to clarify how empathic design is currently identified, used and distinguished from traditional design methods across domains. By mapping key frameworks, highlighting challenges, this paper provides guidance for both researchers and design practitioners.
 
 ## Research Goals
 
