@@ -177,3 +177,12 @@ html[data-theme="dark"] .lab-theme-toggle .lab-theme-icon--moon { display: block
 .lab-cta__button:hover { opacity: 0.9; color: var(--global-bg-color); }
 .lab-cta__button--secondary { background: transparent; color: var(--global-link-color); }
 .lab-cta__button--secondary:hover { color: var(--global-link-color); background: var(--global-border-color); }
+
+/* Home: quick stats and lab director */
+.lab-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1em; padding: 1.25em 0; border-top: 1px solid var(--global-border-color); border-bottom: 1px solid var(--global-border-color); text-align: center; }
+.lab-stat__number { display: block; font-size: 2rem; font-weight: bold; line-height: 1.1; }
+.lab-stat__label { display: block; font-size: 0.875rem; opacity: 0.8; }
+.lab-director { display: flex; gap: 1.25em; align-items: flex-start; }
+.lab-director__photo { flex-shrink: 0; width: 160px; height: 160px; object-fit: cover; }
+.lab-director__name { margin-top: 0; }
+@media (max-width: 600px) { .lab-director { flex-direction: column; } .lab-stat__number { font-size: 1.5rem; } }

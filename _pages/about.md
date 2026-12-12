@@ -34,6 +34,25 @@ redirect_from:
   </p>
 </section>
 
+<section class="lab-section lab-stats" aria-label="Lab at a glance">
+  {% assign active_projects = site.projects | where: 'status', 'Active' %}
+  <div class="lab-stat"><span class="lab-stat__number">{{ site.publications.size }}</span><span class="lab-stat__label">Publications</span></div>
+  <div class="lab-stat"><span class="lab-stat__number">{{ active_projects.size }}</span><span class="lab-stat__label">Ongoing projects</span></div>
+  <div class="lab-stat"><span class="lab-stat__number">4</span><span class="lab-stat__label">University collaborations</span></div>
+</section>
+
+<section class="lab-section" aria-labelledby="director-heading">
+  <h2 id="director-heading">Lab Director</h2>
+  {% assign director = site.data.team | where: 'group', 'Principal Investigator' | first %}
+  <div class="lab-director">
+    <img class="lab-director__photo" src="{{ director.avatar | relative_url }}" alt="Portrait of {{ director.name | escape }}" width="160" height="160" loading="lazy">
+    <div>
+      <h3 class="lab-director__name"><a href="{{ '/team/#ekaterina-muravevskaia' | relative_url }}">{{ director.name | escape }}</a></h3>
+      <p>{{ director.bio | escape }}</p>
+    </div>
+  </div>
+</section>
+
 <section class="lab-section" aria-labelledby="news-heading">
   <h2 id="news-heading">News</h2>
   {% if site.data.news.size > 0 %}
