@@ -25,6 +25,7 @@ team_layout: true
               <h3 class="lab-team-person__name">{{ member.name | escape }}</h3>
             {% if member.website %}</a>{% endif %}
             {% if member.email %}<a class="lab-team-person__email" href="mailto:{{ member.email | escape }}">{{ member.email | escape }}</a>{% endif %}
+            {% if member.linkedin %}<a class="lab-team-person__linkedin" href="{{ member.linkedin }}" aria-label="{{ member.name | escape }} on LinkedIn"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> LinkedIn</a>{% endif %}
             {% if member.role %}<p class="lab-team-person__role">{{ member.role | escape }}</p>{% endif %}
           </article>
       {% endfor %}
@@ -37,7 +38,7 @@ team_layout: true
       <h2 id="alumni">Alumni</h2>
       <ul class="lab-team-alumni">
         {% for member in alumni %}
-          <li id="{{ member.name | remove: 'Dr. ' | slugify }}">{% if member.website %}<a href="{{ member.website | relative_url }}">{{ member.name | escape }}</a>{% else %}{{ member.name | escape }}{% endif %}{% if member.alumni_note %}, {{ member.alumni_note | escape }}{% endif %}</li>
+          <li id="{{ member.name | remove: 'Dr. ' | slugify }}">{% if member.website %}<a href="{{ member.website | relative_url }}">{{ member.name | escape }}</a>{% else %}{{ member.name | escape }}{% endif %}{% if member.alumni_note %}, {{ member.alumni_note | escape }}{% endif %}{% if member.linkedin %} <a class="lab-team-alumni__linkedin" href="{{ member.linkedin }}" aria-label="{{ member.name | escape }} on LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>{% endif %}</li>
         {% endfor %}
       </ul>
     </section>

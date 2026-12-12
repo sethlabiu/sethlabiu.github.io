@@ -2,6 +2,8 @@
 title: "Designing an Interactive Empathy Assessment Tool using Role-Play"
 excerpt: "The project focuses on designing an interactive version (role-play based) of an empathy assessment tool based on an existing validated self-report tool (in particular, KEDS Scale for children, that uses a picture of a social situation to discuss the emotions and evaluate a child's 3 components of empathy: affective, cognitive, behavioral)."
 status: "Active"
+featured: true
+featured_order: 2
 ---
 
 The project focuses on designing an interactive version (role-play based) of an empathy assessment tool based on an existing validated self-report tool (in particular, KEDS Scale for children, that uses a picture of a social situation to discuss the emotions and evaluate a child's 3 components of empathy: affective, cognitive, behavioral).

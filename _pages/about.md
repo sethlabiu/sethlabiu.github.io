@@ -22,6 +22,18 @@ redirect_from:
   <p>Led by Dr. Ekaterina Muravevskaia at Indiana University Indianapolis, we collaborate with researchers at Amrita University, the University of Michigan, Virginia Tech, and Marist University.</p>
 </section>
 
+<section class="lab-section" aria-labelledby="featured-heading">
+  <div class="lab-section__heading"><h2 id="featured-heading">Featured Projects</h2><a href="{{ '/projects/' | relative_url }}">All projects</a></div>
+  {% assign featured = site.projects | where: 'featured', true | sort: 'featured_order' %}
+  <div class="lab-project-list lab-project-list--featured">
+    {% for project in featured limit:3 %}{% include lab/project-item.html project=project %}{% endfor %}
+  </div>
+  <p class="lab-cta">
+    <a class="lab-cta__button" href="{{ '/projects/' | relative_url }}">Explore our work</a>
+    <a class="lab-cta__button lab-cta__button--secondary" href="{{ '/team/#work-with-us' | relative_url }}">Join our research</a>
+  </p>
+</section>
+
 <section class="lab-section" aria-labelledby="news-heading">
   <h2 id="news-heading">News</h2>
   {% if site.data.news.size > 0 %}
