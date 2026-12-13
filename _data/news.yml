@@ -9,9 +9,6 @@
 # - date: 2027-01-15
 #   text: "Short announcement. [Read more](https://example.com)."
 
-- date: 2026-12-11
-  text: "Our new lab website is live, with updated team, project, and publication pages."
-
 - date: 2026-10-01
   text: "Shreya Kamath presented [Designing VR Games for Emotional Intelligence](/publications/designing-vr-games-emotional-intelligence/) at the 20th European Conference on Games Based Learning (ECGBL 2026) in Darmstadt, Germany."
 
