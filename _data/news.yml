@@ -1,6 +1,22 @@
-# News appears between Research and Selected Publications on the homepage.
-# Newest entries appear first (up to five). Keep [] until real news is supplied.
-# Example:
-# - date: 2026-12-02
-#   text: "A short lab announcement."
-[]
+# News appears on the homepage between the intro and Selected Publications.
+# The five newest items show, newest first.
+#
+# HOW TO ADD NEWS
+# Add a new item at the top of the list below. Keep it to one or two sentences.
+# Good topics: a paper accepted or published, a talk or presentation, an event,
+# a new member, a grant, or an award. Links use Markdown: [text](url).
+#
+# - date: 2027-01-15
+#   text: "Short announcement. [Read more](https://example.com)."
+
+- date: 2026-12-11
+  text: "Our new lab website is live, with updated team, project, and publication pages."
+
+- date: 2026-10-01
+  text: "Shreya Kamath presented [Designing VR Games for Emotional Intelligence](/publications/designing-vr-games-emotional-intelligence/) at the 20th European Conference on Games Based Learning (ECGBL 2026) in Darmstadt, Germany."
+
+- date: 2026-07-06
+  text: "Our paper [Exploring Educators’ Perspectives on VR and AI for Social-Emotional Learning in Middle Schools](/publications/educators-perspectives-vr-ai-sel/) appeared at IEEE ICALT 2026 in Hung Yen, Vietnam."
+
+- date: 2026-06-24
+  text: "Our work-in-progress paper [“You Need to Know What Not To Do”: Co-Designing VR to Support Empathy and Social Decision-Making in Children](/publications/co-designing-vr-empathy-social-decision-making/) was presented at ACM IDC 2026 in Brighton, UK."
