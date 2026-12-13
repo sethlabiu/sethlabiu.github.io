@@ -10,7 +10,7 @@ team_layout: true
 <div class="lab-team-page">
   <section aria-labelledby="work-with-us">
     <h2 id="work-with-us">Work with us!</h2>
-    <p>Interested in our research on empathy, immersive technologies, and human-centered design? We offer positions for independent study, and research assistants. Please contact Dr. Ekaterina Muravevskaia at <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a> to discuss research and collaboration opportunities.</p>
+    <p>Interested in our research on empathy, immersive technologies, and human-centered design? We offer positions for independent study, and research assistants. Please contact Dr. Ekaterina Muravevskaia at <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a> to discuss research and collaboration opportunities, or use our <a href="{{ '/contact/' | relative_url }}">contact form</a>.</p>
   </section>
 
   {% assign current_members = site.data.team | where_exp: 'member', "member.group != 'Alumni'" %}

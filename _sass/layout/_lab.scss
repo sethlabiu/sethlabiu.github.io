@@ -173,3 +173,19 @@ html[data-theme="dark"] .lab-theme-toggle .lab-theme-icon--moon { display: block
 .lab-project-list--featured { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1em; }
 .lab-project-list--featured .lab-project .lab-project__link { display: block; }
 .lab-project-list--featured .lab-project__image { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; }
+
+/* Contact page */
+.lab-contact-form { max-width: 640px; }
+.lab-contact-form__row { margin: 0 0 1.1em; }
+.lab-contact-form label { display: block; margin: 0 0 0.35em; font-weight: 600; color: var(--global-text-color); }
+.lab-contact-form input,
+.lab-contact-form select,
+.lab-contact-form textarea { width: 100%; padding: 0.6em 0.7em; font: inherit; color: var(--global-text-color); background: var(--global-bg-color); border: 1px solid var(--global-border-color); border-radius: 6px; }
+.lab-contact-form textarea { resize: vertical; min-height: 9em; }
+.lab-contact-form input:focus-visible,
+.lab-contact-form select:focus-visible,
+.lab-contact-form textarea:focus-visible,
+.lab-contact-form__submit:focus-visible { outline: 3px solid #2F7F93; outline-offset: 2px; }
+.lab-contact-form__submit { padding: 0.65em 1.3em; font: inherit; font-weight: 600; color: #fff; background: #254D87; border: 0; border-radius: 6px; cursor: pointer; }
+.lab-contact-form__submit:hover { background: #1d3d6b; }
+.lab-contact-form__note { margin: 0.9em 0 0; font-size: 0.9rem; color: var(--global-text-color); }

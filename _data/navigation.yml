@@ -10,3 +10,5 @@ main:
     url: /team/
   - title: "Social"
     url: /social/
+  - title: "Contact"
+    url: /contact/
