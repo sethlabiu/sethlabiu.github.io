@@ -28,6 +28,7 @@ $sidebar-screen-min-width   : 1024px;
 
 /* Default light theme for the site */
 :root {
+    color-scheme: only light;
     --global-base-color                 : #{$primary-color};
     --global-bg-color                   : #faf7ef;
     --global-footer-bg-color            : #f3eee3;
