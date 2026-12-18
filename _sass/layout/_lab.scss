@@ -15,9 +15,9 @@
 }
 
 .lab-nav { display: flex; align-items: center; gap: 2em; min-height: 64px; }
-.lab-brand { display: inline-flex; align-items: center; gap: 1rem; min-width: 0; color: var(--global-text-color); text-decoration: none; }
+.lab-brand { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 0.55rem; min-width: 0; color: var(--global-text-color); text-decoration: none; }
 .lab-brand:hover { color: var(--global-text-color); }
-.lab-brand__logo { display: block; flex-shrink: 0; width: 64px; height: auto; }
+.lab-brand__logo { display: block; flex-shrink: 0; width: auto; height: 40px; }
 .lab-brand__text { display: flex; flex-direction: column; min-width: 0; gap: 0.3rem; }
 .lab-brand__title { font-family: "Sora", "Inter", sans-serif; font-size: 1.75rem; font-weight: 700; color: #254E8A; line-height: 1.1; white-space: nowrap; }
 .lab-brand__tagline { font-size: 0.875rem; font-weight: normal; line-height: 1.4; }
@@ -36,7 +36,7 @@
 .lab-mobile-menu a[aria-current] { font-weight: bold; }
 
 @media (min-width: 1060px) {
-  .lab-nav, .lab-brand, .lab-nav__right { align-items: flex-end; }
+  .lab-nav, .lab-nav__right { align-items: flex-end; }
   .lab-nav__links a { padding-block: 0; line-height: 1.4; }
 }
 
@@ -88,8 +88,8 @@
 @media (max-width: 600px) {
   .lab-site .masthead__inner-wrap { padding-block: 1em; }
   .lab-nav { gap: 0.75em; }
-  .lab-brand { gap: 0.6rem; }
-  .lab-brand__logo { width: 44px; }
+  .lab-brand { gap: 0.4rem; }
+  .lab-brand__logo { width: auto; height: 30px; }
   .lab-brand__title { font-size: 1.375rem; }
   .lab-brand__tagline { font-size: 0.875rem; }
   .lab-nav__right { gap: 0.25em; }

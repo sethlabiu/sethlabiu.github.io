@@ -2,9 +2,9 @@
   <div class="masthead__inner-wrap">
     <nav class="lab-nav" aria-label="Main navigation">
       <a class="lab-brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }} home">
-        <img class="lab-brand__logo" src="{{ '/images/logo/seth-lab-icon.svg' | relative_url }}" alt="" width="64" height="64">
+        <img class="lab-brand__logo" src="{{ '/images/logo/seth-lab-horizontal-navy.svg' | relative_url }}" alt="{{ site.title | escape }}" width="912" height="179">
         <span class="lab-brand__text">
-          <span class="lab-brand__title">{{ site.title | escape }}</span>
+          
           {% if site.tagline %}
             {% capture tagline_emphasis %}<span class="lab-brand__tagline-aside">(<em class="lab-brand__tagline-emphasis">l<span>i</span>tt<span>l</span>e</em>)</span>{% endcapture %}
             <span class="lab-brand__tagline">{{ site.tagline | escape | replace: '(little)', tagline_emphasis }}</span>
