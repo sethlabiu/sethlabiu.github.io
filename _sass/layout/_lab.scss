@@ -19,7 +19,7 @@
 .lab-brand:hover { color: var(--global-text-color); }
 .lab-brand__logo { display: block; flex-shrink: 0; width: 64px; height: auto; }
 .lab-brand__text { display: flex; flex-direction: column; min-width: 0; gap: 0.3rem; }
-.lab-brand__title { font-size: 1.75rem; font-weight: bold; line-height: 1.1; white-space: nowrap; }
+.lab-brand__title { font-family: "Sora", "Inter", sans-serif; font-size: 1.75rem; font-weight: 700; color: #254E8A; line-height: 1.1; white-space: nowrap; }
 .lab-brand__tagline { font-size: 0.875rem; font-weight: normal; line-height: 1.4; }
 .lab-brand__tagline-aside { white-space: nowrap; }
 .lab-brand__tagline-emphasis { color: #c7353e; font-style: italic; }
@@ -177,7 +177,7 @@
 .lab-contact-form input:focus-visible,
 .lab-contact-form select:focus-visible,
 .lab-contact-form textarea:focus-visible,
-.lab-contact-form__submit:focus-visible { outline: 3px solid #2F7F93; outline-offset: 2px; }
-.lab-contact-form__submit { padding: 0.65em 1.3em; font: inherit; font-weight: 600; color: #fff; background: #254D87; border: 0; border-radius: 6px; cursor: pointer; }
-.lab-contact-form__submit:hover { background: #1d3d6b; }
+.lab-contact-form__submit:focus-visible { outline: 3px solid var(--seth-lavender-deep); outline-offset: 2px; }
+.lab-contact-form__submit { padding: 0.65em 1.3em; font: inherit; font-weight: 600; color: #fff; background: var(--global-base-color); border: 0; border-radius: 6px; cursor: pointer; }
+.lab-contact-form__submit:hover { background: #0E2240; }
 .lab-contact-form__note { margin: 0.9em 0 0; font-size: 0.9rem; color: var(--global-text-color); }

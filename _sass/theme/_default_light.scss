@@ -2,7 +2,7 @@
     DEFAULT THEME - LIGHT VERSION
     ========================================================================== */
 /* Color codes used for the theme */
-$primary-color              : #2f7f93;
+$primary-color              : #254E8A; // SETH Navy (Figma brand system)
 $gray                       : #7a8288;
 $dark-gray                  : mix(#000, $gray, 40%);
 $darker-gray                : mix(#000, $gray, 60%);
@@ -11,7 +11,7 @@ $lighter-gray               : mix(#fff, $gray, 90%);
 
 /* Color codes used for the site */
 $danger-color               : #ee5f5b;
-$info-color                 : #2f7f93;
+$info-color                 : #254E8A;
 $notice-color               : #7a8288;
 $success-color              : #62c462;
 $warning-color              : #f89406;
@@ -26,24 +26,32 @@ $navicon-height             : 4px;
 $sidebar-link-max-width     : 250px;
 $sidebar-screen-min-width   : 1024px;
 
+/* SETH Lab brand palette (Figma "Seth Lab logo designs", Brand System > 05 Colour)
+   Navy #254E8A, Ink #0E2240, Sky #58C8FF, Mint #DAF0EE, Lavender #E2DBFF,
+   Lavender Deep #664DCB, Frost #F4FCFF, Slate #5A6B85, Line #DCE8F8 */
+$seth-navy: #254E8A; $seth-ink: #0E2240; $seth-mint: #DAF0EE; $seth-lavender: #E2DBFF;
+$seth-lavender-deep: #664DCB; $seth-frost: #F4FCFF; $seth-slate: #5A6B85; $seth-line: #DCE8F8;
+
 /* Default light theme for the site */
 :root {
     color-scheme: only light;
-    --global-base-color                 : #{$primary-color};
-    --global-bg-color                   : #faf7ef;
-    --global-footer-bg-color            : #f3eee3;
-    --global-border-color               : #e5ded0;
-    --global-dark-border-color          : #d9cfbe;
-    --global-code-background-color      : #f5f0e6;
-    --global-code-text-color            : #{$darker-gray};
-    --global-fig-caption-color          : mix(#fff,  #{$dark-gray}, 25%);
-    --global-link-color                 : #52adc8;
-    --global-link-color-hover           : mix(#000, #2f7f93, 25%);
-    --global-link-color-visited         : mix(#fff, #2f7f93, 25%);  
-    --global-masthead-link-color        : #{$dark-gray};
-    --global-masthead-link-color-hover  : mix(#000, #{$gray}, 25%);    
-    --global-text-color                 : #{$dark-gray};
-    --global-text-color-light           : #{$light-gray};
-    --global-thead-color                : #f3eee3;
+    --global-base-color                 : #{$seth-navy};
+    --global-bg-color                   : #ffffff;
+    --global-footer-bg-color            : #{$seth-mint};
+    --global-border-color               : #{$seth-line};
+    --global-dark-border-color          : #{$seth-slate};
+    --global-code-background-color      : #{$seth-frost};
+    --global-code-text-color            : #{$seth-ink};
+    --global-fig-caption-color          : #{$seth-slate};
+    --global-link-color                 : #{$seth-navy};
+    --global-link-color-hover           : #{$seth-lavender-deep};
+    --global-link-color-visited         : #{$seth-navy};
+    --global-masthead-link-color        : #{$seth-ink};
+    --global-masthead-link-color-hover  : #{$seth-navy};
+    --global-text-color                 : #{$seth-ink};
+    --global-text-color-light           : #{$seth-slate};
+    --global-thead-color                : #{$seth-mint};
+    --seth-lavender                     : #{$seth-lavender};
+    --seth-lavender-deep                : #{$seth-lavender-deep};
+    --seth-slate                        : #{$seth-slate};
 }
-
