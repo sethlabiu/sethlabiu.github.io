@@ -15,16 +15,11 @@
 <noscript><link rel="stylesheet" href="{{ base_path }}/assets/css/fontawesome.css"></noscript>
 {% endunless %}
 
-<!-- favicon from https://commons.wikimedia.org/wiki/File:OOjs_UI_icon_academic-progressive.svg -->
-{% if page.lab_page %}
-<link rel="icon" type="image/png" href="{{ '/images/lab-logo.png' | relative_url }}">
-<link rel="apple-touch-icon" href="{{ '/images/lab-logo.png' | relative_url }}">
-{% else %}
-<link rel="apple-touch-icon" sizes="180x180" href="{{ base_path }}/images/apple-touch-icon-180x180.png"/>
+<!-- SETH Lab icons, built by scripts/make-logo-assets.py from the Figma logo set -->
 <link rel="icon" type="image/svg+xml" href="{{ base_path }}/images/favicon.svg"/>
+<link rel="icon" href="{{ base_path }}/images/favicon.ico" sizes="16x16 32x32 48x48"/>
+<link rel="apple-touch-icon" sizes="180x180" href="{{ base_path }}/images/apple-touch-icon-180x180.png"/>
 <link rel="manifest" href="{{ base_path }}/images/manifest.json"/>
-<link rel="icon" href="{{ base_path }}/images/favicon.ico"/>
-{% endif %}
 <meta name="theme-color" content="#faf7ef"/>
 
 <!-- end custom head snippets -->
